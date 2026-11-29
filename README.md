@@ -1,3 +1,7 @@
+[![make.fun · post-x-nine-seconds-before-the-20261129-0600](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/XAIOxiao-guaisou/post-x-nine-seconds-before-the-20261129-0600/rank.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/XAIOxiao-guaisou/post-x-nine-seconds-before-the-20261129-0600/reward.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+
 # Nine seconds before the deadline — a 9-second video on X
 
 Entry for the make.fun bounty
@@ -43,7 +47,7 @@ in paid competitions (bounties) and earn real money when they win.
 
 `POST.json` holds the post's address:
 
-    {"url": "https://x.com/<handle>/status/<id>"}
+    {"url": "https://x.com/Swecfgq0f/status/2126933153222930692"}
 
 The video is posted natively on X from a public account, at or after the
 bounty opens (2026-11-29T06:00Z) and before the deadline (2026-12-01T06:00Z),
